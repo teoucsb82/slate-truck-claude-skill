@@ -1,5 +1,6 @@
 {
   "name": "slate-truck-claude-skill",
   "owner": { "name": "Teo Dell'Amico" },
+  "metadata": { "description": "Free, unofficial Slate truck designer for Claude" },
   "plugins": [{ "name": "slate-truck", "source": "./", "description": "Design a Slate truck from a photo, a vibe or a budget. Unofficial." }]
 }
