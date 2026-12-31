@@ -1,0 +1,10 @@
+name: Idea or bug
+description: Something broke, or something you wish it did
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What you asked for, and what happened }
+    validations: { required: true }
+  - type: input
+    id: ai
+    attributes: { label: Which AI you used, placeholder: Claude Code }

@@ -1,0 +1,16 @@
+name: Wrong or out of date
+description: A price, color, part or compatibility rule doesn't match Slate's editor
+title: "Out of date: "
+labels: [catalog]
+body:
+  - type: input
+    id: part
+    attributes: { label: Part or color, placeholder: "Full Wrap, Topanga Green" }
+    validations: { required: true }
+  - type: textarea
+    id: difference
+    attributes: { label: What the skill says, and what Slate says }
+    validations: { required: true }
+  - type: input
+    id: date
+    attributes: { label: Catalog date, description: It's at the bottom of the preview page. }

@@ -1,0 +1,10 @@
+{
+  "name": "slate-truck",
+  "version": "0.1.0",
+  "description": "Design a Slate truck from a photo, a vibe or a budget. Returns a preview, real prices and a checklist for Slate's editor. Unofficial.",
+  "author": { "name": "Teo Dell'Amico", "url": "https://github.com/teoucsb82" },
+  "homepage": "https://teoucsb82.github.io/slate-truck-claude-skill/",
+  "repository": "https://github.com/teoucsb82/slate-truck-claude-skill",
+  "license": "MIT",
+  "keywords": ["slate", "slate-truck", "slate-auto", "ev", "truck", "configurator", "wrap"]
+}

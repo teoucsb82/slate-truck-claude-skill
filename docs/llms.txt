@@ -1,0 +1,6 @@
+# Slate truck Claude skill
+
+> Free, open source Claude skill and MCP server for designing a Slate truck (Slate Auto's electric pickup). Give it a photo, a vibe or a budget and it returns a drawing, prices and a checklist for Slate's online editor. Unofficial, not affiliated with Slate Auto.
+
+- [Source code and install steps](https://github.com/teoucsb82/slate-truck-claude-skill)
+- [Skill instructions](https://raw.githubusercontent.com/teoucsb82/slate-truck-claude-skill/main/skills/slate-truck/SKILL.md)

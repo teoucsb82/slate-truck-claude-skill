@@ -1,0 +1,22 @@
+{
+  "name": "slate-truck-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude skill and MCP server for designing Slate Auto truck builds",
+  "scripts": {
+    "collect": "tsx scripts/collect.ts",
+    "build-data": "tsx scripts/build-data.ts",
+    "build": "esbuild src/cli.ts src/mcp.ts --bundle --platform=node --target=node18 --format=esm --out-extension:.js=.mjs --outdir=skills/slate-truck/scripts --banner:js=\"import{createRequire}from'node:module';const require=createRequire(import.meta.url);\"",
+    "typecheck": "tsc",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "zod": "^4.6.7"
+  }
+}
