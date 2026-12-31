@@ -13,7 +13,7 @@ This is an unofficial fan project. It is not affiliated with or endorsed by Slat
 
 The maintainer reports having written approval from Slate for collecting and publishing the catalog data and for linking to the editor.
 
-**Approval reference:** TODO before publishing. Add the date, the Slate contact, and where the approval is kept.
+**Approval reference:** not recorded here yet.
 
 If the approval is withdrawn or turns out to be narrower, stop running `scripts/collect.ts` and remove `skills/slate-truck/data/`.
 
